@@ -1,0 +1,30 @@
+{
+  "configurations" : [
+    {
+      "id" : "E68DD32E-2A25-464E-A7EC-5CCCE44D3891",
+      "name" : "Test Scheme Action",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "performanceAntipatternCheckerEnabled" : true,
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:Github Explorer.xcodeproj",
+      "identifier" : "274026002E992012004ACA68",
+      "name" : "Github Explorer"
+    }
+  },
+  "testTargets" : [
+    {
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:Github Explorer.xcodeproj",
+        "identifier" : "27D3C36C2E9A4D5F00401498",
+        "name" : "Github Explorer Tests"
+      }
+    }
+  ],
+  "version" : 1
+}
